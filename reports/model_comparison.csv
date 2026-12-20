@@ -1,0 +1,4 @@
+model,cv_auc,test_auc,test_pr_auc
+Gradient Boosting,0.8493,0.8446,0.6578
+Random Forest,0.8454,0.84,0.6405
+Logistic Regression,0.8449,0.8393,0.6298
