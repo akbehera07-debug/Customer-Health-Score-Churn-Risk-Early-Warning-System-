@@ -1,4 +1,0 @@
-health_band,band_order,score_range,colour
-Healthy,1,60-100,#3C8D5A
-At-Risk,2,30-59.9,#E0A030
-Critical,3,0-29.9,#C0392B
